@@ -12,10 +12,10 @@ if (process.env.LAVALINK_NODES) {
 }
 
 export const config: BotConfig = {
-  token: process.env.TOKEN || "",
-  clientId: process.env.CLIENT_ID || "",
+  token: process.env.TOKEN || "MTE0NzsLiUwrt10sBsfySwMwNA.GRvFtD.c0MAg0j2KAdl_c18GC2mwqsLiUwrt10sBsfySw",
+  clientId: process.env.CLIENT_ID || "1509626568207630416",
   language: "en",
-  ownerID: process.env.OWNER_ID ? process.env.OWNER_ID.split(",") : [""],
+  ownerID: process.env.OWNER_ID ? process.env.OWNER_ID.split(",") : ["968064337019301888"],
   databaseUrl: process.env.DATABASE_URL || "",
   spotifyClientId: process.env.SPOTIFY_CLIENT_ID || "",
   spotifyClientSecret: process.env.SPOTIFY_CLIENT_SECRET || "",
@@ -50,4 +50,3 @@ export const config: BotConfig = {
   nodes: parsedNodes,
   useIntents: process.env.USE_INTENTS === "true",
 };
-
